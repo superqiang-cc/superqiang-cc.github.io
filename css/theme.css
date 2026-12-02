@@ -194,7 +194,8 @@ body>.navbar .brand:hover {
 	border-radius: 4px;
 	box-shadow: 1px 1px 2px 0px #E0E0E0;
 	width: 487px;
-	height: 616px;
+	min-height: 616px;
+	padding-bottom: 10px;
 }
 
 #media .post_row .last {
